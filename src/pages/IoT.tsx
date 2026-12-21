@@ -4,7 +4,7 @@ import PageHero from '../components/PageHero';
 import Reveal from '../components/Reveal';
 import Seo from '../components/Seo';
 import SolutionCrossLinks from '../components/SolutionCrossLinks';
-import { IoTHeroIllustration } from '../components/Illustrations';
+import { EcosystemHeroIllustration as IoTHeroIllustration } from '../components/Illustrations';
 import { baseSchemas, webPageSchema, breadcrumbSchema } from '../lib/seo';
 
 const outcomes = [
