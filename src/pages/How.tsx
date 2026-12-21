@@ -159,27 +159,27 @@ export default function How() {
         ]}
       />
 
-      {/* ===== Prologue — cinematic dark hero ===== */}
-      <section className="relative overflow-hidden bg-navy-800 pt-32 lg:pt-44 pb-20 lg:pb-28">
-        <div className="absolute inset-0 grid-bg-navy opacity-40" aria-hidden />
-        <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-b from-transparent to-white" aria-hidden />
+      {/* ===== Prologue ===== */}
+      <section className="relative overflow-hidden pt-32 lg:pt-44 pb-20 lg:pb-28">
+        <div className="absolute inset-0 grid-bg opacity-60" aria-hidden />
+        <div className="absolute top-0 right-0 h-[500px] w-[500px] rounded-full opacity-[0.04] blur-3xl gradient-brand" aria-hidden />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="grid items-center gap-12 lg:grid-cols-[1fr_1.1fr]">
             <div>
               <Reveal>
-                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-navy-300">
+                <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em] text-navy-400">
                   <span className="h-px w-8 gradient-brand" />
                   A true-to-life story
                 </span>
               </Reveal>
               <Reveal delay={1}>
-                <h1 className="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tightest text-white">
+                <h1 className="mt-6 font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-[1.05] tracking-tightest text-navy-800">
                   Three owners. Three countries.
                   <span className="gradient-brand-text"> One Minchi.</span>
                 </h1>
               </Reveal>
               <Reveal delay={2}>
-                <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-200">
+                <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-500">
                   This is the story of Peter, Hannah and Saman — three joint-venture owners
                   who met at Minchi and turned twelve scattered businesses into one clear picture.
                   Scroll to follow their journey, and see how the whole ecosystem works for them.
@@ -194,9 +194,9 @@ export default function How() {
                     Start your own story
                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5" />
                   </Link>
-                  <span className="inline-flex items-center gap-2 text-sm text-navy-300">
+                  <span className="inline-flex items-center gap-2 text-sm text-navy-400">
                     Scroll to begin
-                    <ArrowDown className="h-4 w-4 animate-bounce text-brand-yellow" />
+                    <ArrowDown className="h-4 w-4 animate-bounce text-brand-orange" />
                   </span>
                 </div>
               </Reveal>

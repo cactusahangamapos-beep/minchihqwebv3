@@ -33,7 +33,7 @@ export function HeroWorld({ uid }: SceneProps) {
 
       {/* twinkling stars */}
       {stars.map(([x, y, r], i) => (
-        <circle key={i} cx={x} cy={y} r={r} fill="white" opacity="0.5" className="animate-pulse-soft" style={{ animationDelay: `${i * 0.45}s` }} />
+        <circle key={i} cx={x} cy={y} r={r} fill="#15162A" opacity="0.14" className="animate-pulse-soft" style={{ animationDelay: `${i * 0.45}s` }} />
       ))}
 
       {/* rotating globe arcs */}
@@ -41,14 +41,14 @@ export function HeroWorld({ uid }: SceneProps) {
         <path d="M 472 148 A 165 165 0 0 0 195 105" stroke={`url(#${G})`} strokeWidth="1.5" strokeLinecap="round" opacity="0.5" />
         <path d="M 175 330 A 165 165 0 0 0 452 340" stroke={`url(#${G})`} strokeWidth="1.5" strokeLinecap="round" opacity="0.3" />
       </g>
-      <circle cx="325" cy="235" r="165" stroke="white" strokeOpacity="0.08" strokeWidth="1" />
-      <circle cx="325" cy="235" r="120" stroke="white" strokeOpacity="0.05" strokeWidth="1" />
+      <circle cx="325" cy="235" r="165" stroke="#15162A" strokeOpacity="0.08" strokeWidth="1" />
+      <circle cx="325" cy="235" r="120" stroke="#15162A" strokeOpacity="0.05" strokeWidth="1" />
 
       {/* owner nodes */}
       {owners.map((o, i) => (
         <g key={o.label} transform={`translate(${o.x}, ${o.y})`}>
           <g className="animate-float-slow" style={{ animationDelay: `${i * 1.2}s` }}>
-            <circle r="30" fill="#1F2240" stroke="white" strokeOpacity="0.15" strokeWidth="1.25" />
+            <circle r="30" fill="white" stroke="#15162A" strokeOpacity="0.1" strokeWidth="1.25" />
             <circle r="30" fill={`url(#${G})`} opacity="0.08" />
             <circle r="5" fill={`url(#${G})`} />
             <circle r="5" fill="none" stroke={`url(#${G})`} opacity="0.5">
@@ -63,13 +63,13 @@ export function HeroWorld({ uid }: SceneProps) {
       {/* converging comets */}
       {paths.map((d, i) => (
         <g key={i}>
-          <path d={d} stroke="white" strokeOpacity="0.08" strokeWidth="1.25" fill="none" />
+          <path d={d} stroke="#15162A" strokeOpacity="0.08" strokeWidth="1.25" fill="none" />
           <path d={d} stroke={`url(#${G})`} strokeWidth="2" strokeLinecap="round" strokeDasharray="12 200" className="animate-flow-comet" style={{ animationDelay: `${i * 1.3}s` }} fill="none" />
         </g>
       ))}
 
       {/* centre hub */}
-      <circle cx="325" cy="235" r="56" fill="#0B0C1A" stroke="white" strokeOpacity="0.12" strokeWidth="1.25" />
+      <circle cx="325" cy="235" r="56" fill="#15162A" />
       <circle cx="325" cy="235" r="66" fill="none" stroke={`url(#${G})`} strokeWidth="1.5" opacity="0.5" className="animate-pulse-soft" />
       <image href="/Minchi_Logo.png" x="310" y="207" width="30" height="30" preserveAspectRatio="xMidYMid meet" />
       <text x="325" y="258" textAnchor="middle" fill="white" style={{ fontSize: '9.5px', fontWeight: 700, letterSpacing: '0.18em', fontFamily: 'Plus Jakarta Sans' }}>MINCHI HQ</text>
